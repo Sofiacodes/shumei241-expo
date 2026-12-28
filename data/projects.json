@@ -1,0 +1,661 @@
+{
+  "exhibition": {
+    "title": "游境 · 交互视界",
+    "subtitle": "数媒241《交互指令设计》课程线上作品展",
+    "year": "2026",
+    "department": "数字媒体艺术专业 · 数媒241班",
+    "course": "《交互指令设计》结课联合展",
+    "preface": "当古典园林、传世名画、非遗技艺与江城文脉走入三维实时交互空间，静态的“观看”由此转化为可步入、可触发、可对话的“游历”。本次线上展览汇集数媒241班 11 组团队的 Unity 3D 交互场景作品，跨越江南古建、文学记忆、生态博物与异域小镇三大展区，呈现青年创作者以交互指令激活文化叙事的多元探索。"
+  },
+  "zones": [
+    {
+      "id": "all",
+      "code": "ALL",
+      "name": "全部展品",
+      "desc": "11 组三维交互漫游与数字仿真课程作品全景"
+    },
+    {
+      "id": "jiangnan",
+      "code": "01",
+      "name": "江南古建与诗意漫游",
+      "desc": "以数字建模与空间交互活化《清明上河图》、西湖断桥与苏州古典园林"
+    },
+    {
+      "id": "culture",
+      "code": "02",
+      "name": "文脉非遗与博物空间",
+      "desc": "从鲁迅散文记忆、非遗剪纸展馆、长江水生博物到新中式茶空间的交互叙事"
+    },
+    {
+      "id": "towns",
+      "code": "03",
+      "name": "街巷风情与异域小镇",
+      "desc": "跨越芜湖古城徽派深巷、欧式罗兰小镇与西部荒漠靶场的沉浸式游历"
+    }
+  ],
+  "projects": [
+    {
+      "id": "ex-01",
+      "code": "EX-01",
+      "title": "入画虹桥",
+      "subtitle": "《清明上河图》虹桥段 3D 交互漫游场景",
+      "zone": "jiangnan",
+      "group": "XY组",
+      "members": [
+        "王晓宇（组长）",
+        "朱子晨"
+      ],
+      "engine": "Unity 3D / 3D混元",
+      "tags": [
+        "清明上河图",
+        "数字人讲解",
+        "雨滴特效",
+        "文化问答"
+      ],
+      "durationSec": 319,
+      "slideCount": 26,
+      "summary": "以北宋名画《清明上河图》虹桥核心段为蓝本，基于 Unity 3D 复刻木拱虹桥、汴河舟楫与宋代市井商铺，让传世静态古画蜕变为可步入、可听讲、可问答的国风数字漫游空间。",
+      "highlights": [
+        "内置虚拟数字人讲解员引导漫游，串联虹桥木拱工艺与汴河市井故事",
+        "搭载雨滴粒子动态天气氛围，强化宋代烟雨河岸的沉浸质感",
+        "多点位点击公告栏、古画展板与显示屏，触发宋代饮品商铺图文与动态影像",
+        "设计场景物品互动问答交互，让观众在趣味答题中走近宋代民俗文化"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-01.webp",
+      "slides": [
+        "./media/slides/ex-01/slide_01.webp",
+        "./media/slides/ex-01/slide_02.webp",
+        "./media/slides/ex-01/slide_03.webp",
+        "./media/slides/ex-01/slide_04.webp",
+        "./media/slides/ex-01/slide_05.webp",
+        "./media/slides/ex-01/slide_06.webp",
+        "./media/slides/ex-01/slide_07.webp",
+        "./media/slides/ex-01/slide_08.webp",
+        "./media/slides/ex-01/slide_09.webp",
+        "./media/slides/ex-01/slide_10.webp",
+        "./media/slides/ex-01/slide_11.webp",
+        "./media/slides/ex-01/slide_12.webp",
+        "./media/slides/ex-01/slide_13.webp",
+        "./media/slides/ex-01/slide_14.webp",
+        "./media/slides/ex-01/slide_15.webp",
+        "./media/slides/ex-01/slide_16.webp",
+        "./media/slides/ex-01/slide_17.webp",
+        "./media/slides/ex-01/slide_18.webp",
+        "./media/slides/ex-01/slide_19.webp",
+        "./media/slides/ex-01/slide_20.webp",
+        "./media/slides/ex-01/slide_21.webp",
+        "./media/slides/ex-01/slide_22.webp",
+        "./media/slides/ex-01/slide_23.webp",
+        "./media/slides/ex-01/slide_24.webp",
+        "./media/slides/ex-01/slide_25.webp",
+        "./media/slides/ex-01/slide_26.webp"
+      ],
+      "videoSizeMB": 60.6,
+      "bilibili": {
+        "bvid": "BV16T2wzuEn3",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-02",
+      "code": "EX-02",
+      "title": "西湖断桥",
+      "subtitle": "春日西湖断桥桥头轻量化数字文旅漫游",
+      "zone": "jiangnan",
+      "group": "一元二次方程组",
+      "members": [
+        "刘灿宇（组长）",
+        "方韵涵",
+        "崔涵予",
+        "谭梦冉"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "西湖十景",
+        "第一人称漫游",
+        "区域触发",
+        "环境声景"
+      ],
+      "durationSec": 209,
+      "slideCount": 23,
+      "summary": "聚焦杭州西湖断桥桥头、青石板桥面、临湖亲水平台与远山雷峰塔等核心游览尺度，以精细化局部复刻探索轻量化数字文旅的沉浸表达。",
+      "highlights": [
+        "参照实景格局还原断桥石拱、湖面游船停靠区与「云水光中」亲水休憩空间",
+        "采用第一人称自由漫游与规划游线打卡机制，步入春日西湖烟水意境",
+        "集成区域触发交互标牌与环境声景光影变化，实现景区线上沉浸预览"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-02.webp",
+      "slides": [
+        "./media/slides/ex-02/slide_01.webp",
+        "./media/slides/ex-02/slide_02.webp",
+        "./media/slides/ex-02/slide_03.webp",
+        "./media/slides/ex-02/slide_04.webp",
+        "./media/slides/ex-02/slide_05.webp",
+        "./media/slides/ex-02/slide_06.webp",
+        "./media/slides/ex-02/slide_07.webp",
+        "./media/slides/ex-02/slide_08.webp",
+        "./media/slides/ex-02/slide_09.webp",
+        "./media/slides/ex-02/slide_10.webp",
+        "./media/slides/ex-02/slide_11.webp",
+        "./media/slides/ex-02/slide_12.webp",
+        "./media/slides/ex-02/slide_13.webp",
+        "./media/slides/ex-02/slide_14.webp",
+        "./media/slides/ex-02/slide_15.webp",
+        "./media/slides/ex-02/slide_16.webp",
+        "./media/slides/ex-02/slide_17.webp",
+        "./media/slides/ex-02/slide_18.webp",
+        "./media/slides/ex-02/slide_19.webp",
+        "./media/slides/ex-02/slide_20.webp",
+        "./media/slides/ex-02/slide_21.webp",
+        "./media/slides/ex-02/slide_22.webp",
+        "./media/slides/ex-02/slide_23.webp"
+      ],
+      "videoSizeMB": 53.8,
+      "bilibili": {
+        "bvid": "BV1Vn2wz8EBW",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-03",
+      "code": "EX-03",
+      "title": "从百草园到三味书屋",
+      "subtitle": "经典文学无动线探索与鲁迅专题虚拟展馆",
+      "zone": "culture",
+      "group": "关东组",
+      "members": [
+        "刘虹汐（组长）",
+        "刘铭珊",
+        "周彤"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "文学活化",
+        "AI数字人对话",
+        "空间音频",
+        "场景传送"
+      ],
+      "durationSec": 143,
+      "slideCount": 21,
+      "summary": "以鲁迅经典散文为蓝本搭建无固定动线的自由漫游世界，将百草园童趣景物、三味书屋后园与独立鲁迅专题纪念馆融为一体，让课本文字跃然立体空间。",
+      "highlights": [
+        "复刻菜畦、石井栏、桑椹与冬日竹筐捕鸟装置，点击即可触发捕鸟交互影像与史料注解",
+        "鲁迅纪念馆内设语音/文字双模态智能数字讲解员，支持自由对话答疑与导览",
+        "近距离触发青蛙鸣叫与书屋后院清幽背景乐，以空间声景精准呼应原文心境",
+        "设置纪念馆导览路牌触发机制，实现户外园区到室内展厅的一键无缝传送"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-03.webp",
+      "slides": [
+        "./media/slides/ex-03/slide_01.webp",
+        "./media/slides/ex-03/slide_02.webp",
+        "./media/slides/ex-03/slide_03.webp",
+        "./media/slides/ex-03/slide_04.webp",
+        "./media/slides/ex-03/slide_05.webp",
+        "./media/slides/ex-03/slide_06.webp",
+        "./media/slides/ex-03/slide_07.webp",
+        "./media/slides/ex-03/slide_08.webp",
+        "./media/slides/ex-03/slide_09.webp",
+        "./media/slides/ex-03/slide_10.webp",
+        "./media/slides/ex-03/slide_11.webp",
+        "./media/slides/ex-03/slide_12.webp",
+        "./media/slides/ex-03/slide_13.webp",
+        "./media/slides/ex-03/slide_14.webp",
+        "./media/slides/ex-03/slide_15.webp",
+        "./media/slides/ex-03/slide_16.webp",
+        "./media/slides/ex-03/slide_17.webp",
+        "./media/slides/ex-03/slide_18.webp",
+        "./media/slides/ex-03/slide_19.webp",
+        "./media/slides/ex-03/slide_20.webp",
+        "./media/slides/ex-03/slide_21.webp"
+      ],
+      "videoSizeMB": 36.0,
+      "bilibili": {
+        "bvid": "BV1GW2wztEEE",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-04",
+      "code": "EX-04",
+      "title": "苏州园林 · 虚拟漫游",
+      "subtitle": "“水—院—山”古典造园空间与多视角交互",
+      "zone": "jiangnan",
+      "group": "吴彦组",
+      "members": [
+        "王子翰（组长）",
+        "王稷城",
+        "刘俊",
+        "姚添钦",
+        "余肖德"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "苏州园林",
+        "多视角切换",
+        "框景借景",
+        "UI交互"
+      ],
+      "durationSec": 302,
+      "slideCount": 11,
+      "summary": "团队实地踏勘苏州古典园林并提炼“理水、框景、借景、移步换景”造园语言，在 Unity 中精准还原“一水居中、院落环抱、山林为屏”的三层空间格局。",
+      "highlights": [
+        "从手绘平面分区草图一一对位落地廊下观湖、湖心亭曲桥、庭院牌坊四大高还原点位",
+        "支持第一人称自由行走、高空鸟瞰全景与预设经典机位一键视角切换",
+        "内置完善碰撞边界约束、靠近景点自动弹出解说面板及快捷键 UI 帮助系统"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-04.webp",
+      "slides": [
+        "./media/slides/ex-04/slide_01.webp",
+        "./media/slides/ex-04/slide_02.webp",
+        "./media/slides/ex-04/slide_03.webp",
+        "./media/slides/ex-04/slide_04.webp",
+        "./media/slides/ex-04/slide_05.webp",
+        "./media/slides/ex-04/slide_06.webp",
+        "./media/slides/ex-04/slide_07.webp",
+        "./media/slides/ex-04/slide_08.webp",
+        "./media/slides/ex-04/slide_09.webp",
+        "./media/slides/ex-04/slide_10.webp",
+        "./media/slides/ex-04/slide_11.webp"
+      ],
+      "videoSizeMB": 81.7,
+      "bilibili": {
+        "bvid": "BV1VH2wzfEaB",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-05",
+      "code": "EX-05",
+      "title": "国风游园记 · 苏州留园",
+      "subtitle": "留园沉浸式漫游与画卷收集成就交互系统",
+      "zone": "jiangnan",
+      "group": "四人行组",
+      "members": [
+        "孟雨霏（队长）",
+        "杨倩倩",
+        "郑诗雨",
+        "张雪"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "苏州留园",
+        "收集通关",
+        "成就系统",
+        "对话交互"
+      ],
+      "durationSec": 318,
+      "slideCount": 29,
+      "summary": "穿行在苏州留园迂回廊径之间，精准呈现涵碧山房、曲溪楼、可亭、荷花池与假山等经典空间，并将园林观览与游戏化收集通关机制有机融合。",
+      "highlights": [
+        "规划主线与副线双动线：集齐两幅散落画卷并抵达半野草堂大门即可触发通关",
+        "各特色园林片区匹配专属植物山石造景与沉浸式环境音效",
+        "设计按键对话交互及《水经注》、兰草书签、荷风折扇等文化道具与成就收集体系"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-05.webp",
+      "slides": [
+        "./media/slides/ex-05/slide_01.webp",
+        "./media/slides/ex-05/slide_02.webp",
+        "./media/slides/ex-05/slide_03.webp",
+        "./media/slides/ex-05/slide_04.webp",
+        "./media/slides/ex-05/slide_05.webp",
+        "./media/slides/ex-05/slide_06.webp",
+        "./media/slides/ex-05/slide_07.webp",
+        "./media/slides/ex-05/slide_08.webp",
+        "./media/slides/ex-05/slide_09.webp",
+        "./media/slides/ex-05/slide_10.webp",
+        "./media/slides/ex-05/slide_11.webp",
+        "./media/slides/ex-05/slide_12.webp",
+        "./media/slides/ex-05/slide_13.webp",
+        "./media/slides/ex-05/slide_14.webp",
+        "./media/slides/ex-05/slide_15.webp",
+        "./media/slides/ex-05/slide_16.webp",
+        "./media/slides/ex-05/slide_17.webp",
+        "./media/slides/ex-05/slide_18.webp",
+        "./media/slides/ex-05/slide_19.webp",
+        "./media/slides/ex-05/slide_20.webp",
+        "./media/slides/ex-05/slide_21.webp",
+        "./media/slides/ex-05/slide_22.webp",
+        "./media/slides/ex-05/slide_23.webp",
+        "./media/slides/ex-05/slide_24.webp",
+        "./media/slides/ex-05/slide_25.webp",
+        "./media/slides/ex-05/slide_26.webp",
+        "./media/slides/ex-05/slide_27.webp",
+        "./media/slides/ex-05/slide_28.webp",
+        "./media/slides/ex-05/slide_29.webp"
+      ],
+      "videoSizeMB": 74.4,
+      "bilibili": {
+        "bvid": "BV1VH2wzfEnx",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-06",
+      "code": "EX-06",
+      "title": "罗兰小镇",
+      "subtitle": "欧式复古风情 3D 虚拟小镇与多媒体触发交互",
+      "zone": "towns",
+      "group": "夜醒小组",
+      "members": [
+        "党梦菲（组长）",
+        "金艺婷",
+        "郑家弋",
+        "胡依涵"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "欧式小镇",
+        "数字人导览",
+        "视频触发",
+        "小桥流水声景"
+      ],
+      "durationSec": 26,
+      "slideCount": 19,
+      "summary": "基于 Unity 构建充满复古浪漫气息的欧式罗兰小镇，围绕中心广场、河道桥梁与沿街建筑展开轻量化 3D 漫游与多模态触发交互实践。",
+      "highlights": [
+        "进入场景即由开局 UI 弹窗与虚拟数字人迎接，快速导览小镇全貌",
+        "靠近广场中心雕像自动触发景观介绍视频，点击沿街建筑弹出图文展板",
+        "结合全局 2D 漫游配乐与“小桥流水”区域触发溪水音效，离区自动淡出停止"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-06.webp",
+      "slides": [
+        "./media/slides/ex-06/slide_01.webp",
+        "./media/slides/ex-06/slide_02.webp",
+        "./media/slides/ex-06/slide_03.webp",
+        "./media/slides/ex-06/slide_04.webp",
+        "./media/slides/ex-06/slide_05.webp",
+        "./media/slides/ex-06/slide_06.webp",
+        "./media/slides/ex-06/slide_07.webp",
+        "./media/slides/ex-06/slide_08.webp",
+        "./media/slides/ex-06/slide_09.webp",
+        "./media/slides/ex-06/slide_10.webp",
+        "./media/slides/ex-06/slide_11.webp",
+        "./media/slides/ex-06/slide_12.webp",
+        "./media/slides/ex-06/slide_13.webp",
+        "./media/slides/ex-06/slide_14.webp",
+        "./media/slides/ex-06/slide_15.webp",
+        "./media/slides/ex-06/slide_16.webp",
+        "./media/slides/ex-06/slide_17.webp",
+        "./media/slides/ex-06/slide_18.webp",
+        "./media/slides/ex-06/slide_19.webp"
+      ],
+      "videoSizeMB": 6.4,
+      "bilibili": {
+        "bvid": "BV1pw2wzkERy",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-07",
+      "code": "EX-07",
+      "title": "非遗剪纸 · 虚拟文化展馆",
+      "subtitle": "东方镂空美学非遗展陈与剪纸拼图交互体验",
+      "zone": "culture",
+      "group": "山林四友组",
+      "members": [
+        "严若然（组长）",
+        "韦燕春",
+        "任静雯",
+        "张佳雯"
+      ],
+      "engine": "Unity 3D / PlayMaker",
+      "tags": [
+        "非遗剪纸",
+        "PlayMaker",
+        "拼图小游戏",
+        "知识问答"
+      ],
+      "durationSec": 114,
+      "slideCount": 23,
+      "summary": "“一剪一戳，都是传承的味道！”作品将二维传统剪纸纹样、宣纸肌理与中式红格隔断转化为三维虚拟民俗展馆，贯通序厅、历史长廊、流派展区与剪纸工坊。",
+      "highlights": [
+        "系统呈现剪纸四大流派、生肖窗花与镂空民俗展品，塑造鲜明东方视觉辨识度",
+        "运用 PlayMaker 与视频组件构建展品点击科普弹窗与动态文化影像讲解",
+        "创新融入剪纸知识趣味问答与互动拼图小游戏，在动手拼接中感悟传统构图之美"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-07.webp",
+      "slides": [
+        "./media/slides/ex-07/slide_01.webp",
+        "./media/slides/ex-07/slide_02.webp",
+        "./media/slides/ex-07/slide_03.webp",
+        "./media/slides/ex-07/slide_04.webp",
+        "./media/slides/ex-07/slide_05.webp",
+        "./media/slides/ex-07/slide_06.webp",
+        "./media/slides/ex-07/slide_07.webp",
+        "./media/slides/ex-07/slide_08.webp",
+        "./media/slides/ex-07/slide_09.webp",
+        "./media/slides/ex-07/slide_10.webp",
+        "./media/slides/ex-07/slide_11.webp",
+        "./media/slides/ex-07/slide_12.webp",
+        "./media/slides/ex-07/slide_13.webp",
+        "./media/slides/ex-07/slide_14.webp",
+        "./media/slides/ex-07/slide_15.webp",
+        "./media/slides/ex-07/slide_16.webp",
+        "./media/slides/ex-07/slide_17.webp",
+        "./media/slides/ex-07/slide_18.webp",
+        "./media/slides/ex-07/slide_19.webp",
+        "./media/slides/ex-07/slide_20.webp",
+        "./media/slides/ex-07/slide_21.webp",
+        "./media/slides/ex-07/slide_22.webp",
+        "./media/slides/ex-07/slide_23.webp"
+      ],
+      "videoSizeMB": 16.8,
+      "bilibili": {
+        "bvid": "BV1752wzeEcz",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-08",
+      "code": "EX-08",
+      "title": "芜湖长江水生生物博物馆",
+      "subtitle": "“过去—现在—危机”长江生态科普虚拟展馆",
+      "zone": "culture",
+      "group": "洛克组",
+      "members": [
+        "陈佳玉（组长）",
+        "郑奕雯"
+      ],
+      "engine": "Unity 3D / ImageSpace",
+      "tags": [
+        "长江生态",
+        "1:1江豚模型",
+        "数字人问答",
+        "科普交互"
+      ],
+      "durationSec": 128,
+      "slideCount": 24,
+      "summary": "立足芜湖—铜陵长江段水生生物资源，以“过去—现在—危机”单向叙事动线打造序厅、档案厅、远古厅与濒危厅，呼吁公众关注长江生物多样性保护。",
+      "highlights": [
+        "立体陈列远古鱼龙骨架与 1:1 长江江豚三维模型，结合数据展板解析长江鱼类演变",
+        "整合图片点击放大、图文简介弹窗、视频讲解与生态保护选择题等多维科普交互",
+        "馆内配备虚拟数字人实时问答系统，打破传统博物馆单向展板阅读局限"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-08.webp",
+      "slides": [
+        "./media/slides/ex-08/slide_01.webp",
+        "./media/slides/ex-08/slide_02.webp",
+        "./media/slides/ex-08/slide_03.webp",
+        "./media/slides/ex-08/slide_04.webp",
+        "./media/slides/ex-08/slide_05.webp",
+        "./media/slides/ex-08/slide_06.webp",
+        "./media/slides/ex-08/slide_07.webp",
+        "./media/slides/ex-08/slide_08.webp",
+        "./media/slides/ex-08/slide_09.webp",
+        "./media/slides/ex-08/slide_10.webp",
+        "./media/slides/ex-08/slide_11.webp",
+        "./media/slides/ex-08/slide_12.webp",
+        "./media/slides/ex-08/slide_13.webp",
+        "./media/slides/ex-08/slide_14.webp",
+        "./media/slides/ex-08/slide_15.webp",
+        "./media/slides/ex-08/slide_16.webp",
+        "./media/slides/ex-08/slide_17.webp",
+        "./media/slides/ex-08/slide_18.webp",
+        "./media/slides/ex-08/slide_19.webp",
+        "./media/slides/ex-08/slide_20.webp",
+        "./media/slides/ex-08/slide_21.webp",
+        "./media/slides/ex-08/slide_22.webp",
+        "./media/slides/ex-08/slide_23.webp",
+        "./media/slides/ex-08/slide_24.webp"
+      ],
+      "videoSizeMB": 21.6,
+      "bilibili": {
+        "bvid": "BV1BV2wzNEMU",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-09",
+      "code": "EX-09",
+      "title": "西部小镇 · Western Town",
+      "subtitle": "荒漠拓荒人文聚落与第一人称射击交互场景",
+      "zone": "towns",
+      "group": "神人组",
+      "members": [
+        "蔺申洋（组长）",
+        "秦天恩",
+        "骆雨帆",
+        "李浩平"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "西部牛仔",
+        "第一人称射击",
+        "物理弹道",
+        "10+建筑群"
+      ],
+      "durationSec": 140,
+      "slideCount": 11,
+      "summary": "以西部荒漠牛仔聚落为独特切口，构建包含教堂群、蒸汽机车火车站、马厩牧场、主街酒店与靶场在内的完整 3D 小镇，拓展虚拟仿真题材边界。",
+      "highlights": [
+        "完整搭建 10 余座西部风格木构建筑与风车、水井、铁轨、沙丘仙人掌地貌景观",
+        "突破纯步行漫游模式，打造带后坐力反馈与真实物理弹道轨迹的第一人称左轮射击系统",
+        "北侧射击靶场配设四座木质靶牌，兼顾荒漠人文聚落游览与强反馈交互趣味"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-09.webp",
+      "slides": [
+        "./media/slides/ex-09/slide_01.webp",
+        "./media/slides/ex-09/slide_02.webp",
+        "./media/slides/ex-09/slide_03.webp",
+        "./media/slides/ex-09/slide_04.webp",
+        "./media/slides/ex-09/slide_05.webp",
+        "./media/slides/ex-09/slide_06.webp",
+        "./media/slides/ex-09/slide_07.webp",
+        "./media/slides/ex-09/slide_08.webp",
+        "./media/slides/ex-09/slide_09.webp",
+        "./media/slides/ex-09/slide_10.webp",
+        "./media/slides/ex-09/slide_11.webp"
+      ],
+      "videoSizeMB": 32.1,
+      "bilibili": {
+        "bvid": "BV1Wc2wzVEqQ",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-10",
+      "code": "EX-10",
+      "title": "茶馆游览 · 新中式虚拟空间",
+      "subtitle": "原木红墙东方意境与茶文化互动展陈",
+      "zone": "culture",
+      "group": "第11组",
+      "members": [
+        "戴丽莎",
+        "龚少羽"
+      ],
+      "engine": "Unity 3D",
+      "tags": [
+        "新中式茶馆",
+        "科普互动大屏",
+        "水墨壁画",
+        "菜单导航"
+      ],
+      "durationSec": 139,
+      "slideCount": 10,
+      "summary": "将传统茶文化与现代展陈设计相融，以原木格栅、红墙灰砖与“水榭听香”水墨山水壁画构筑兼具茶史科普与品茗休闲意境的新中式虚拟茶馆。",
+      "highlights": [
+        "精细打造前厅接待区、泡茶品茗台与分层茶品陈列架，立体展示茶罐、茶饼与茶具",
+        "嵌入式茶文化科普大屏支持动画播放与暂停控制，生动讲述茶叶起源与茶史脉络",
+        "设计完整入口主菜单（进入茶馆/茶馆介绍/退出）、信息弹窗与随时返回导航体系"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-10.webp",
+      "slides": [
+        "./media/slides/ex-10/slide_01.webp",
+        "./media/slides/ex-10/slide_02.webp",
+        "./media/slides/ex-10/slide_03.webp",
+        "./media/slides/ex-10/slide_04.webp",
+        "./media/slides/ex-10/slide_05.webp",
+        "./media/slides/ex-10/slide_06.webp",
+        "./media/slides/ex-10/slide_07.webp",
+        "./media/slides/ex-10/slide_08.webp",
+        "./media/slides/ex-10/slide_09.webp",
+        "./media/slides/ex-10/slide_10.webp"
+      ],
+      "videoSizeMB": 26.4,
+      "bilibili": {
+        "bvid": "BV1L72wzaEa3",
+        "page": 1
+      }
+    },
+    {
+      "id": "ex-11",
+      "code": "EX-11",
+      "title": "古城街巷交互虚拟漫游",
+      "subtitle": "芜湖古城花街与徽派深巷声景漫游系统",
+      "zone": "towns",
+      "group": "风雨无组",
+      "members": [
+        "张咏（组长）",
+        "张梦雷",
+        "江美琪",
+        "朱宇倩"
+      ],
+      "engine": "Unity 3D / AI建筑建模",
+      "tags": [
+        "芜湖古城",
+        "空间声景",
+        "路牌传送",
+        "细节交互"
+      ],
+      "durationSec": 108,
+      "slideCount": 12,
+      "summary": "数字化复原芜湖古城花街商业区、马头墙徽派深巷民居与文庙庭院，以“轻量化、易实现、强沉浸”为原则打造富有烟火气的线上古城先行导览。",
+      "highlights": [
+        "结合 AI 建筑模型生成与手工布局优化，还原老字号花街商铺与静谧徽派民居片区",
+        "构建片区自动声景系统：花街市井叫卖、深巷风声木窗、文庙悠远钟鼓随行切换",
+        "入口导览路牌支持跨片区快速传送，更融入点击街巷小猫触发音效等温暖细节反馈"
+      ],
+      "videoUrl": "",
+      "posterUrl": "./media/posters/ex-11.webp",
+      "slides": [
+        "./media/slides/ex-11/slide_01.webp",
+        "./media/slides/ex-11/slide_02.webp",
+        "./media/slides/ex-11/slide_03.webp",
+        "./media/slides/ex-11/slide_04.webp",
+        "./media/slides/ex-11/slide_05.webp",
+        "./media/slides/ex-11/slide_06.webp",
+        "./media/slides/ex-11/slide_07.webp",
+        "./media/slides/ex-11/slide_08.webp",
+        "./media/slides/ex-11/slide_09.webp",
+        "./media/slides/ex-11/slide_10.webp",
+        "./media/slides/ex-11/slide_11.webp",
+        "./media/slides/ex-11/slide_12.webp"
+      ],
+      "videoSizeMB": 27.4,
+      "bilibili": {
+        "bvid": "BV1L72wzaEbC",
+        "page": 1
+      }
+    }
+  ]
+}
