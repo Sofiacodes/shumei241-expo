@@ -62,7 +62,7 @@
         "设计场景物品互动问答交互，让观众在趣味答题中走近宋代民俗文化"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-01.webp",
+      "posterUrl": "./media/posters/ex-01.webp?v=2",
       "slides": [
         "./media/slides/ex-01/slide_01.webp",
         "./media/slides/ex-01/slide_02.webp",
@@ -126,7 +126,7 @@
         "集成区域触发交互标牌与环境声景光影变化，实现景区线上沉浸预览"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-02.webp",
+      "posterUrl": "./media/posters/ex-02.webp?v=2",
       "slides": [
         "./media/slides/ex-02/slide_01.webp",
         "./media/slides/ex-02/slide_02.webp",
@@ -187,7 +187,7 @@
         "设置纪念馆导览路牌触发机制，实现户外园区到室内展厅的一键无缝传送"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-03.webp",
+      "posterUrl": "./media/posters/ex-03.webp?v=2",
       "slides": [
         "./media/slides/ex-03/slide_01.webp",
         "./media/slides/ex-03/slide_02.webp",
@@ -247,7 +247,7 @@
         "内置完善碰撞边界约束、靠近景点自动弹出解说面板及快捷键 UI 帮助系统"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-04.webp",
+      "posterUrl": "./media/posters/ex-04.webp?v=2",
       "slides": [
         "./media/slides/ex-04/slide_01.webp",
         "./media/slides/ex-04/slide_02.webp",
@@ -296,7 +296,7 @@
         "设计按键对话交互及《水经注》、兰草书签、荷风折扇等文化道具与成就收集体系"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-05.webp",
+      "posterUrl": "./media/posters/ex-05.webp?v=2",
       "slides": [
         "./media/slides/ex-05/slide_01.webp",
         "./media/slides/ex-05/slide_02.webp",
@@ -363,7 +363,7 @@
         "结合全局 2D 漫游配乐与“小桥流水”区域触发溪水音效，离区自动淡出停止"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-06.webp",
+      "posterUrl": "./media/posters/ex-06.webp?v=2",
       "slides": [
         "./media/slides/ex-06/slide_01.webp",
         "./media/slides/ex-06/slide_02.webp",
@@ -420,7 +420,7 @@
         "创新融入剪纸知识趣味问答与互动拼图小游戏，在动手拼接中感悟传统构图之美"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-07.webp",
+      "posterUrl": "./media/posters/ex-07.webp?v=2",
       "slides": [
         "./media/slides/ex-07/slide_01.webp",
         "./media/slides/ex-07/slide_02.webp",
@@ -479,7 +479,7 @@
         "馆内配备虚拟数字人实时问答系统，打破传统博物馆单向展板阅读局限"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-08.webp",
+      "posterUrl": "./media/posters/ex-08.webp?v=2",
       "slides": [
         "./media/slides/ex-08/slide_01.webp",
         "./media/slides/ex-08/slide_02.webp",
@@ -541,7 +541,7 @@
         "北侧射击靶场配设四座木质靶牌，兼顾荒漠人文聚落游览与强反馈交互趣味"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-09.webp",
+      "posterUrl": "./media/posters/ex-09.webp?v=2",
       "slides": [
         "./media/slides/ex-09/slide_01.webp",
         "./media/slides/ex-09/slide_02.webp",
@@ -588,7 +588,7 @@
         "设计完整入口主菜单（进入茶馆/茶馆介绍/退出）、信息弹窗与随时返回导航体系"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-10.webp",
+      "posterUrl": "./media/posters/ex-10.webp?v=2",
       "slides": [
         "./media/slides/ex-10/slide_01.webp",
         "./media/slides/ex-10/slide_02.webp",
@@ -636,7 +636,7 @@
         "入口导览路牌支持跨片区快速传送，更融入点击街巷小猫触发音效等温暖细节反馈"
       ],
       "videoUrl": "",
-      "posterUrl": "./media/posters/ex-11.webp",
+      "posterUrl": "./media/posters/ex-11.webp?v=2",
       "slides": [
         "./media/slides/ex-11/slide_01.webp",
         "./media/slides/ex-11/slide_02.webp",
